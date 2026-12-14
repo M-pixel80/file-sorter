@@ -10,4 +10,5 @@ for file in os.listdir(folder):
         os.makedirs(target, exist_ok=True)
         shutil.move(file, os.path.join(target, file))
 
-print("done")
+print("sorted successfully")
+
